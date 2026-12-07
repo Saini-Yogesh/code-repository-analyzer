@@ -1,0 +1,533 @@
+{
+  "repo": "Squizyy",
+  "target_path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy",
+  "mode": "full",
+  "is_git": true,
+  "ground_truth": {
+    "git": {
+      "commit_count": 18,
+      "unique_contributors": 3,
+      "branch_count": 1,
+      "meaningful_commit_count": 14,
+      "last_update": "2026-11-06",
+      "first_commit": "2026-10-14",
+      "active_span_months": 0.8,
+      "history_integrity": {
+        "appears_intact": true,
+        "has_merge_commits": false,
+        "force_push_risk": false,
+        "single_bulk_commit": false,
+        "notes": []
+      },
+      "all_contributors": [
+        {
+          "name": "Saini-Yogesh",
+          "email": "yogesh.saini4002@gmail.com",
+          "commits": 11
+        },
+        {
+          "name": "yogesh-saini-ciper",
+          "email": "yogesh.saini@ciperanalytics.com",
+          "commits": 6
+        },
+        {
+          "name": "Yogesh Saini",
+          "email": "156106869+Saini-Yogesh@users.noreply.github.com",
+          "commits": 1
+        }
+      ],
+      "all_contributors_count": 3,
+      "source": "git"
+    },
+    "loc": {
+      "value": 42296,
+      "breakdown": {
+        "code": 42296,
+        "comment": 1082,
+        "blank": 7935,
+        "nFiles": 273
+      },
+      "source": "cloc"
+    },
+    "languages": {
+      "total_count": 6,
+      "core_count": 6,
+      "core_list": [
+        "liquid",
+        "HTML",
+        "CSS",
+        "JSX",
+        "JavaScript",
+        "Python"
+      ],
+      "list": [
+        "liquid",
+        "HTML",
+        "CSS",
+        "JSX",
+        "JavaScript",
+        "Python"
+      ],
+      "breakdown": {
+        "liquid": {
+          "loc": 12128,
+          "files": 47,
+          "pct": 28.67
+        },
+        "HTML": {
+          "loc": 9683,
+          "files": 4,
+          "pct": 22.89
+        },
+        "CSS": {
+          "loc": 8734,
+          "files": 49,
+          "pct": 20.65
+        },
+        "JSX": {
+          "loc": 5695,
+          "files": 40,
+          "pct": 13.46
+        },
+        "JavaScript": {
+          "loc": 3953,
+          "files": 80,
+          "pct": 9.35
+        },
+        "Python": {
+          "loc": 2103,
+          "files": 53,
+          "pct": 4.97
+        }
+      },
+      "source": "cloc"
+    }
+  },
+  "tool_metrics": {
+    "tokens": {
+      "llm": 138511,
+      "lexical": 142573
+    },
+    "duplication": {
+      "token_weighted": 0.0,
+      "duplicate_tokens": 0,
+      "exact_duplicate_files": 0,
+      "similar_clusters": []
+    },
+    "compliance": {
+      "is_open_source": false,
+      "license_file": null,
+      "license_type": null,
+      "has_readme": true
+    },
+    "code_age": {
+      "available": true,
+      "sampled_files": 278,
+      "pct_untouched_1yr": 0.0,
+      "pct_untouched_2yr": 0.0,
+      "age_distribution": {
+        "<6m": 278,
+        "6m-1yr": 0,
+        "1yr-2yr": 0,
+        ">2yr": 0
+      },
+      "median_age_months": 1.0
+    },
+    "secrets": {
+      "files_scanned": 173,
+      "findings_count": 9,
+      "findings": [
+        {
+          "file": "db.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/config/db.js",
+          "type": "DB Connection String"
+        },
+        {
+          "file": "verify_contact_live.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify_contact_live.js",
+          "type": "Generic Password"
+        },
+        {
+          "file": "verify_indian_giveaway.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify_indian_giveaway.js",
+          "type": "Generic Password"
+        },
+        {
+          "file": "test_policies.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test_policies.js",
+          "type": "Generic Password"
+        },
+        {
+          "file": "test_live_pages.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test_live_pages.js",
+          "type": "Generic Password"
+        },
+        {
+          "file": "find_sprouts.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/find_sprouts.js",
+          "type": "Generic Password"
+        },
+        {
+          "file": "inspect-live-home.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/inspect-live-home.js",
+          "type": "Generic Password"
+        },
+        {
+          "file": "verify_footer_live.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify_footer_live.js",
+          "type": "Generic Password"
+        },
+        {
+          "file": "check_article.js",
+          "path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_article.js",
+          "type": "Generic Password"
+        }
+      ],
+      "clean": false,
+      "risk_level": "high"
+    }
+  },
+  "heuristics": {
+    "signals": {
+      "hasSource": true,
+      "hasTests": true,
+      "hasConfig": false,
+      "hasCI": false
+    },
+    "structure": {
+      "dirs": 45,
+      "files": 278,
+      "extensions": {
+        ".unknown": 4,
+        ".js": 80,
+        ".css": 50,
+        ".liquid": 47,
+        ".html": 4,
+        ".jsx": 40,
+        ".py": 53
+      },
+      "test_file_count": 24
+    },
+    "ai_detection": {
+      "repo_score": 0.1359,
+      "confidence": "high",
+      "signals": {
+        "uniformity": 0.5787,
+        "duplication": 0.0,
+        "similarity": 0.0,
+        "cluster_density": 0.0,
+        "naming": 0.4913,
+        "smoothness": 0.5083
+      },
+      "per_file_scores": {
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/copy_css.js": 0.1014,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/extract_head_styles.js": 0.1278,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/inspect_home_markup.js": 0.3552,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/check_css_urls.js": 0.0432,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/inspect_all_pages.js": 0.282,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/inspect_exact_sections.js": 0.1524,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/test_all_endpoints.js": 0.4494,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/extract_all_blocks.js": 0.0888,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/compare_home.js": 0.1266,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scratch/convert_section_to_jsx.js": 0.3336,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/server.js": 0.186,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/app.js": 0.3792,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/models/Wholesale.js": 0.0948,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/models/Review.js": 0.0906,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/models/Product.js": 0.3486,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/models/Contest.js": 0.0936,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/models/Newsletter.js": 0.051,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/models/Order.js": 0.2568,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/models/Store.js": 0.0972,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/middleware/errorHandler.js": 0.192,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/middleware/rateLimiter.js": 0.3774,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/middleware/auth.js": 0.1848,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/config/db.js": 0.1014,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/routes/productRoutes.js": 0.0282,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/routes/storeRoutes.js": 0.0216,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/routes/adminRoutes.js": 0.0624,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/routes/formRoutes.js": 0.0822,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/controllers/storeController.js": 0.057,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/controllers/productController.js": 0.1068,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/controllers/adminController.js": 0.1284,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/controllers/formController.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/utils/apiResponse.js": 0.0714,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/services/seedData.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/services/productService.js": 0.3366,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/services/formService.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/server/src/services/storeService.js": 0.336,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/squizyy-shopify-theme/assets/custom.js": 0.5844,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/squizyy-shopify-theme/assets/cart.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/squizyy-shopify-theme/assets/product.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/postcss.config.js": 0.0126,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/tailwind.config.js": 0.297,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/vite.config.js": 0.045,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/App.jsx": 0.4302,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/main.jsx": 0.0318,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/context/CartContext.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/SproutsContest.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/CartPage.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/PrivacyPolicy.jsx": 0.4974,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/Wholesale.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/Home.jsx": 0.1812,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/AdminDashboard.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/OurStory.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/ProductDetails.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/StoreLocator.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/Products.jsx": 0.4254,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/Contact.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/Rules.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/pages/TermsOfService.jsx": 0.4368,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/hooks/useCart.js": 0.0132,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/hooks/useScrollToTop.js": 0.048,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/utils/formatters.js": 0.1548,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/utils/validation.js": 0.0606,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/layout/NewsletterModal.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/layout/AnnouncementBar.jsx": 0.5838,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/layout/Navbar.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/layout/Footer.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/layout/CartDrawer.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/sections/MarqueeCards.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/sections/Hero.jsx": 0.5022,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/sections/InstaFeed.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/sections/Newsletter.jsx": 0.414,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/sections/FeaturesGrid.jsx": 0.4692,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/sections/FullPageMedia.jsx": 0.3936,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/sections/FeatureTicker.jsx": 0.3348,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/common/Button/Button.jsx": 0.1452,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/common/Spinner/Spinner.jsx": 0.0534,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/common/Badge/Badge.jsx": 0.075,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/ProductCard.jsx": 0.3114,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/PdpBuyBox.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/FeaturedProductSection.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/ProductGallery.jsx": 0.5814,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/ProductFaq.jsx": 0.555,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/BottleSelector.jsx": 0.3348,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/ReviewCarousel.jsx": 0.5034,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/ComparisonTable.jsx": 0.4308,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/components/product/GoodStuffOnly.jsx": 0.5118,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/client/src/services/api.js": 0.3276,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_wholesale_hero.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/fetch_getdrizzy.js": 0.1758,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand-client.js": 0.4554,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_squizyy_showcase.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify_contact_live.js": 0.3702,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand-server.js": 0.336,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/patch_mobile_hero.py": 0.3192,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_insta2.py": 0.303,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/scan-brand.js": 0.18,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/find_images.py": 0.0816,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/inspect_sticker.py": 0.159,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/make_perfect_sticker.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify_indian_giveaway.js": 0.3954,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_wholesale_form.py": 0.5946,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_insta3_perfect.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/make_thumbs.py": 0.0504,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/make_indian_social_image.py": 0.516,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/measure_drizzle.py": 0.2292,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_assets.py": 0.0936,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_insta3_final.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test_erase_drizzle.py": 0.2586,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/clean_reconstruct_v2.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/find_dollars.py": 0.1524,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_squizyy_flawless_sticker_v2.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test-live-store.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_flawless_base.py": 0.4488,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify-live-store-full.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/fix_hero_labels.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/inspect_crop.py": 0.1872,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/download_drizzy_files.py": 0.1182,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/fetch_klaviyo.js": 0.18,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_shopify_products.js": 0.1146,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_candidate_images.py": 0.213,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify_live_header_and_sticker.js": 0.222,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test_policies.js": 0.2958,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test_live_pages.js": 0.3744,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/clean_user_bg.py": 0.2202,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/clean_reconstruct.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_drizzy_product_variants.js": 0.1446,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/make_authentic_logo.js": 0.5364,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/reconstruct_clean_foil.py": 0.5112,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_insta4.py": 0.3768,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify-ai-docs.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_perfect_squizyy_sticker.py": 0.5832,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/find_all_theme_images.py": 0.1038,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_insta3.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_live_product_pdp.js": 0.264,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/update_indian_currency.py": 0.3054,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_insta4_verified.py": 0.3486,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_wholesale_form_perfect.py": 0.3456,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_squizyy_master_sticker.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/find_sprouts.js": 0.2778,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/analyze_drizzy_css.js": 0.1458,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand-assets.js": 0.2292,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_squizyy_perfect_sticker.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/inspect_drizzy.js": 0.1692,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/inspect-live-home.js": 0.2688,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_test_foil.py": 0.4728,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/inspect_drizzy_details.js": 0.2034,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify_live_store_fixes.js": 0.5844,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_timeline3.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/verify_footer_live.js": 0.3354,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/perfect_insta2.py": 0.3168,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/patch_insta2.py": 0.2988,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test_curved_text.py": 0.5058,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test-theme-links.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/list_drizzy_assets.js": 0.045,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/find_hero_label.py": 0.0822,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/crop_pancake.py": 0.108,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_insta4_perfect.py": 0.3426,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/create_tv_bg.py": 0.3834,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/fix_full_hero.py": 0.3918,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_article.js": 0.3498,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/test_logos.js": 0.2748,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_tv_bg.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_wholesale_hero_inpaint.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_aus_icon.py": 0.0492,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/list_images.py": 0.09,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate-logo.js": 0.354,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/check_live_font.js": 0.1506,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/extract_drizzy_elements.js": 0.2388,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/clean_screen_bg.py": 0.3132,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/generate_squizyy_final_sticker.py": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/fix_stream.py": 0.3252,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand-theme.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Squizyy/scripts/rebrand_circular_sticker.py": 0.6
+      }
+    },
+    "frameworks": {
+      "package.json": [
+        "express",
+        "react"
+      ],
+      "code_imports": [
+        "Express",
+        "Bottle",
+        "React"
+      ]
+    },
+    "runtime": [
+      "Node.js"
+    ],
+    "infrastructure": {
+      "databases": [
+        "MongoDB"
+      ],
+      "deployment": [],
+      "apis": []
+    },
+    "byte_breakdown": {
+      "JSON": 15099,
+      "Markdown": 50836,
+      "JavaScript": 140108,
+      "Next.js (JavaScript)": 17693,
+      "Express (JavaScript)": 4288,
+      "CSS": 417102,
+      "React (JavaScript)": 598,
+      "HTML": 938378,
+      "React (JSX)": 236501,
+      "Next.js (JSX)": 4156,
+      "Python": 124635
+    },
+    "docs": {
+      "description": "High-fidelity reconstruction and full-stack implementation of the Drizzy reference store ([getdrizzy.co](https://getdrizzy.co/)). Built with a **React.js + JavaScript + Tailwind CSS** frontend and a *...",
+      "has_setup": true,
+      "doc_quality": "High",
+      "env_vars": "Detected in README"
+    },
+    "testing": {
+      "coverage": "N/A",
+      "case_count": 8
+    },
+    "complexity": "Low",
+    "repo_rating": {
+      "rating": 4.92,
+      "label": "Fair",
+      "component_scores": {
+        "commits": 0.12,
+        "dev_span_months": 0.0667,
+        "contributors": 0.6667,
+        "loc": 0.9144,
+        "has_tests": 1.0,
+        "has_ci": 0.0,
+        "test_file_count": 0.5111,
+        "source_file_ratio": 1.0
+      },
+      "meets_minimum": false
+    }
+  },
+  "performance": {
+    "stage0_seconds": 0.02,
+    "stage2_seconds": 0.21,
+    "stage4_seconds": 29.4,
+    "stage5_seconds": 0.07,
+    "total_seconds": 41.52
+  },
+  "github_prs": {
+    "total_pr_count": 0,
+    "open_pr_count": 0,
+    "closed_pr_count": 0,
+    "merged_pr_count": 0,
+    "github_pr_analysis_available": false
+  },
+  "github_api": {
+    "available": false,
+    "reason": "401 {\"message\": \"Bad credentials\", \"documentation_url\": \"https://docs.github.com/rest\", \"status\": \"401\"}"
+  },
+  "full_report_snapshot": {
+    "repo_name": "Squizyy",
+    "is_git": true,
+    "license_type": null,
+    "first_commit_date": "2026-10-14",
+    "last_commit_date": "2026-11-06",
+    "loc_code": 42296,
+    "loc_comment": 1082,
+    "loc_blank": 7935,
+    "loc_files": 273,
+    "lang_count": 5,
+    "languages": "liquid | HTML | CSS | JavaScript | Python",
+    "languages_frontend": "CSS | HTML | JavaScript",
+    "languages_backend": "Python",
+    "commits": 18,
+    "contributors": 3,
+    "all_contributors_count": 3,
+    "all_contributors": "Saini-Yogesh, yogesh-saini-ciper, Yogesh Saini",
+    "branch_count": 1,
+    "meaningful_commit_count": 14,
+    "development_span_months": 0.8,
+    "commits_per_month": "22.5 commits/mo",
+    "git_history_intact": true,
+    "tokens_llm": 138511,
+    "lexical_token": 142573,
+    "duplication_weighted_percent": "0.0%",
+    "code_complexity": "Low",
+    "ai_detection_percent": "13.6%",
+    "frameworks": "package.json: express,react | code_imports: Express,Bottle,React",
+    "framework_frontend": "React",
+    "framework_backend": "Bottle | Express",
+    "databases_used": "MongoDB",
+    "third_party_apis": "",
+    "setup_guidelines": "Present",
+    "security_findings": "Review Required (9)",
+    "documentation_quality": "High",
+    "repo_rating_score": 4.92,
+    "repo_rating_label": "Fair",
+    "languages_percentage_bytes(>5%)": "HTML (49.8%) | CSS (22.1%) | JavaScript (21.4%) | Python (6.6%)",
+    "frameworks_percentage_bytes(>5%)": "React (90.1%) | Next.js (8.3%)",
+    "total_time_seconds": 41.52,
+    "total_pr_count": 0,
+    "open_pr_count": 0,
+    "closed_pr_count": 0,
+    "merged_pr_count": 0,
+    "github_pr_analysis_available": false,
+    "deployment_env": "",
+    "environment_variables": "Detected in README",
+    "stars": "N/A",
+    "forks": "N/A",
+    "watchers": "N/A",
+    "open_issues": "N/A",
+    "creation_date": "N/A",
+    "loc_verified": 42296,
+    "tokenizer_method": "N/A"
+  }
+}

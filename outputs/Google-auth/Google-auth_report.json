@@ -1,0 +1,300 @@
+{
+  "repo": "Google-auth",
+  "target_path": "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Google-auth",
+  "mode": "full",
+  "is_git": true,
+  "ground_truth": {
+    "git": {
+      "commit_count": 2,
+      "unique_contributors": 2,
+      "branch_count": 1,
+      "meaningful_commit_count": 2,
+      "last_update": "2026-11-07",
+      "first_commit": "2026-11-07",
+      "active_span_months": 0.0,
+      "history_integrity": {
+        "appears_intact": true,
+        "has_merge_commits": false,
+        "force_push_risk": false,
+        "single_bulk_commit": false,
+        "notes": []
+      },
+      "all_contributors": [
+        {
+          "name": "Saini-Yogesh",
+          "email": "yogesh.saini4002@gmail.com",
+          "commits": 1
+        },
+        {
+          "name": "Yogesh Saini",
+          "email": "156106869+Saini-Yogesh@users.noreply.github.com",
+          "commits": 1
+        }
+      ],
+      "all_contributors_count": 2,
+      "source": "git"
+    },
+    "loc": {
+      "value": 1538,
+      "breakdown": {
+        "code": 1538,
+        "comment": 88,
+        "blank": 231,
+        "nFiles": 9
+      },
+      "source": "cloc"
+    },
+    "languages": {
+      "total_count": 5,
+      "core_count": 4,
+      "core_list": [
+        "CSS",
+        "JSX",
+        "JavaScript",
+        "HTML"
+      ],
+      "list": [
+        "CSS",
+        "JSX",
+        "JavaScript",
+        "DOS Batch",
+        "HTML"
+      ],
+      "breakdown": {
+        "CSS": {
+          "loc": 653,
+          "files": 2,
+          "pct": 42.46
+        },
+        "JSX": {
+          "loc": 558,
+          "files": 2,
+          "pct": 36.28
+        },
+        "JavaScript": {
+          "loc": 250,
+          "files": 2,
+          "pct": 16.25
+        },
+        "DOS Batch": {
+          "loc": 64,
+          "files": 2,
+          "pct": 4.16
+        },
+        "HTML": {
+          "loc": 13,
+          "files": 1,
+          "pct": 0.85
+        }
+      },
+      "source": "cloc"
+    }
+  },
+  "tool_metrics": {
+    "tokens": {
+      "llm": 9089,
+      "lexical": 9825
+    },
+    "duplication": {
+      "token_weighted": 0.0,
+      "duplicate_tokens": 0,
+      "exact_duplicate_files": 0,
+      "similar_clusters": []
+    },
+    "compliance": {
+      "is_open_source": false,
+      "license_file": null,
+      "license_type": null,
+      "has_readme": true
+    },
+    "code_age": {
+      "available": true,
+      "sampled_files": 11,
+      "pct_untouched_1yr": 0.0,
+      "pct_untouched_2yr": 0.0,
+      "age_distribution": {
+        "<6m": 11,
+        "6m-1yr": 0,
+        "1yr-2yr": 0,
+        ">2yr": 0
+      },
+      "median_age_months": 1.0
+    },
+    "secrets": {
+      "files_scanned": 6,
+      "findings_count": 0,
+      "findings": [],
+      "clean": true,
+      "risk_level": "low"
+    }
+  },
+  "heuristics": {
+    "signals": {
+      "hasSource": true,
+      "hasTests": false,
+      "hasConfig": false,
+      "hasCI": false
+    },
+    "structure": {
+      "dirs": 4,
+      "files": 11,
+      "extensions": {
+        ".bat": 2,
+        ".js": 2,
+        ".unknown": 2,
+        ".html": 1,
+        ".jsx": 2,
+        ".css": 2
+      },
+      "test_file_count": 0
+    },
+    "ai_detection": {
+      "repo_score": 0.0605,
+      "confidence": "low",
+      "signals": {
+        "uniformity": 0.4034,
+        "duplication": 0.0,
+        "similarity": 0.0,
+        "cluster_density": 0.0,
+        "naming": 0.0,
+        "smoothness": 0.4077
+      },
+      "per_file_scores": {
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Google-auth/run.bat": 0.1662,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Google-auth/dev.bat": 0.1146,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Google-auth/server.js": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Google-auth/client/vite.config.js": 0.0642,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Google-auth/client/src/App.jsx": 0.6,
+        "/home/runner/work/code-repository-analyzer/code-repository-analyzer/cloned_repos/Google-auth/client/src/main.jsx": 0.0336
+      }
+    },
+    "frameworks": {
+      "package.json": [
+        "express",
+        "react"
+      ],
+      "code_imports": [
+        "Express",
+        "React"
+      ]
+    },
+    "runtime": [
+      "Node.js"
+    ],
+    "infrastructure": {
+      "databases": [],
+      "deployment": [],
+      "apis": []
+    },
+    "byte_breakdown": {
+      "DOS Batch": 2176,
+      "JSON": 1693,
+      "React (JavaScript)": 9890,
+      "Markdown": 12207,
+      "HTML": 373,
+      "Next.js (JSX)": 25477,
+      "React (JSX)": 229,
+      "CSS": 13249
+    },
+    "docs": {
+      "description": "A modern full-stack web application built with **React 19, Vite, Node.js, Express, and Google Authentication** designed to help you test, inspect, and implement Google Sign-In with total confidence.",
+      "has_setup": true,
+      "doc_quality": "High",
+      "env_vars": "Mapped (.env file present)"
+    },
+    "testing": {
+      "coverage": "N/A",
+      "case_count": 0
+    },
+    "complexity": "Low",
+    "repo_rating": {
+      "rating": 1.58,
+      "label": "Poor",
+      "component_scores": {
+        "commits": 0.0133,
+        "dev_span_months": 0.0,
+        "contributors": 0.5,
+        "loc": 0.1538,
+        "has_tests": 0.0,
+        "has_ci": 0.0,
+        "test_file_count": 0.0,
+        "source_file_ratio": 1.0
+      },
+      "meets_minimum": false
+    }
+  },
+  "performance": {
+    "stage0_seconds": 0.02,
+    "stage2_seconds": 0.04,
+    "stage4_seconds": 0.12,
+    "stage5_seconds": 0.01,
+    "total_seconds": 5.2
+  },
+  "github_prs": {
+    "total_pr_count": 0,
+    "open_pr_count": 0,
+    "closed_pr_count": 0,
+    "merged_pr_count": 0,
+    "github_pr_analysis_available": false
+  },
+  "github_api": {
+    "available": false,
+    "reason": "401 {\"message\": \"Bad credentials\", \"documentation_url\": \"https://docs.github.com/rest\", \"status\": \"401\"}"
+  },
+  "full_report_snapshot": {
+    "repo_name": "Google-auth",
+    "is_git": true,
+    "license_type": null,
+    "first_commit_date": "2026-11-07",
+    "last_commit_date": "2026-11-07",
+    "loc_code": 1538,
+    "loc_comment": 88,
+    "loc_blank": 231,
+    "loc_files": 9,
+    "lang_count": 3,
+    "languages": "CSS | JavaScript | HTML",
+    "languages_frontend": "CSS | HTML | JavaScript",
+    "languages_backend": "",
+    "commits": 2,
+    "contributors": 2,
+    "all_contributors_count": 2,
+    "all_contributors": "Saini-Yogesh, Yogesh Saini",
+    "branch_count": 1,
+    "meaningful_commit_count": 2,
+    "development_span_months": 0.0,
+    "commits_per_month": "0 commits/mo",
+    "git_history_intact": true,
+    "tokens_llm": 9089,
+    "lexical_token": 9825,
+    "duplication_weighted_percent": "0.0%",
+    "code_complexity": "Low",
+    "ai_detection_percent": "6.0%",
+    "frameworks": "package.json: express,react | code_imports: Express,React",
+    "framework_frontend": "React",
+    "framework_backend": "Express",
+    "databases_used": "",
+    "third_party_apis": "",
+    "setup_guidelines": "Present",
+    "security_findings": "Clean",
+    "documentation_quality": "High",
+    "repo_rating_score": 1.58,
+    "repo_rating_label": "Poor",
+    "languages_percentage_bytes(>5%)": "JavaScript (72.3%) | CSS (26.9%)",
+    "frameworks_percentage_bytes(>5%)": "Next.js (71.6%) | React (28.4%)",
+    "total_time_seconds": 5.2,
+    "total_pr_count": 0,
+    "open_pr_count": 0,
+    "closed_pr_count": 0,
+    "merged_pr_count": 0,
+    "github_pr_analysis_available": false,
+    "deployment_env": "",
+    "environment_variables": "Mapped (.env file present)",
+    "stars": "N/A",
+    "forks": "N/A",
+    "watchers": "N/A",
+    "open_issues": "N/A",
+    "creation_date": "N/A",
+    "loc_verified": 1538,
+    "tokenizer_method": "N/A"
+  }
+}
